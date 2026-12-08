@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+keystore.json
+.ks.*
+keys/
+alice/
+bob/
+eve/
+transfer/
+outputs/*.hcs
+outputs/*.hch
+outputs/received_*
+carol/
+data/*.hcs
+data/*.hch
+outputs/*.json.bak
